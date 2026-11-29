@@ -1,0 +1,179 @@
+{
+  "708d9b01bb946a3e431b1902e83e58cd028eaa804492d495424560b39008e56a": {
+    "supplier": "Northstar Paper Co.",
+    "invoiceNumber": "NS-2048",
+    "date": "2026-03-14",
+    "currency": "USD",
+    "documentType": "supplier_invoice",
+    "paymentStatus": "unpaid",
+    "netAmount": 120,
+    "vatBreakdown": [
+      {
+        "rate": 10,
+        "amount": 120,
+        "tax": 12
+      }
+    ],
+    "grossAmount": 132,
+    "adjustments": []
+  },
+  "e0793436b6b963df8397d96049604b985b88a273bd6ad66caaa0d4c110e40b43": {
+    "supplier": "NORTHSTAR PAPER CO",
+    "invoiceNumber": "NS 2048",
+    "date": "2026-03-14",
+    "currency": "USD",
+    "documentType": "supplier_invoice",
+    "paymentStatus": "unpaid",
+    "netAmount": 120,
+    "vatBreakdown": [
+      {
+        "rate": 10,
+        "amount": 120,
+        "tax": 12
+      }
+    ],
+    "grossAmount": 132,
+    "adjustments": []
+  },
+  "dfc44b330b815c68267eeeb04837acca1b7b7ba97e31a8eeeecc0ef749eee926": {
+    "supplier": "Juniper Office Supply",
+    "invoiceNumber": "JOS-310",
+    "date": "2026-04-02",
+    "currency": "USD",
+    "documentType": "supplier_invoice",
+    "paymentStatus": "unpaid",
+    "subtotalAmount": 100,
+    "netAmount": 90,
+    "vatBreakdown": [
+      {
+        "rate": 10,
+        "amount": 90,
+        "tax": 9
+      }
+    ],
+    "grossAmount": 99,
+    "adjustments": [
+      {
+        "type": "discount",
+        "label": "Trade discount",
+        "amount": 10,
+        "includedInNet": true
+      }
+    ]
+  },
+  "8d84265a97c1cd44e2671145d2c0400de3a246197d58bd5b53a2ab172c429207": {
+    "supplier": "Maple City Print",
+    "invoiceNumber": "MCP-81",
+    "date": "2026-04-04",
+    "currency": "USD",
+    "documentType": "supplier_invoice",
+    "paymentStatus": "unpaid",
+    "netAmount": 100,
+    "vatBreakdown": [
+      {
+        "rate": 10,
+        "amount": 100,
+        "tax": 10
+      }
+    ],
+    "grossAmount": 115,
+    "adjustments": [
+      {
+        "type": "charge",
+        "label": "Delivery charge",
+        "amount": 5,
+        "includedInNet": false
+      }
+    ]
+  },
+  "2cd5f2fd37fd4297f5f18dd7e42f522815c88c03b3d83c2da4d46a6d9c25b95f": {
+    "supplier": "Blue Finch Cafe",
+    "invoiceNumber": "",
+    "date": "2026-04-07",
+    "currency": "USD",
+    "documentType": "receipt",
+    "paymentStatus": "paid",
+    "netAmount": 20,
+    "vatBreakdown": [
+      {
+        "rate": 10,
+        "amount": 20,
+        "tax": null
+      }
+    ],
+    "grossAmount": 22,
+    "adjustments": []
+  },
+  "e0538a6dd69853bcd3a03e783019a354001c4baabdb2c5eeb95e1010ce43738d": {
+    "supplier": "Pinecone Hardware",
+    "invoiceNumber": "PH-54",
+    "date": "2026-04-08",
+    "currency": "USD",
+    "documentType": "supplier_invoice",
+    "paymentStatus": "unpaid",
+    "netAmount": 100,
+    "vatBreakdown": [
+      {
+        "rate": 10,
+        "amount": 100,
+        "tax": 10
+      }
+    ],
+    "grossAmount": 112,
+    "adjustments": []
+  },
+  "984bd686d5052ed587d7a1d3c217432b85d6c3e3857115fe261cd995e66fdff0": {
+    "supplier": "Cedar Lane Services",
+    "invoiceNumber": "CL-9",
+    "date": "2026-04-09",
+    "currency": "USD",
+    "documentType": "credit_memo",
+    "paymentStatus": "unclear",
+    "netAmount": 40,
+    "vatBreakdown": [
+      {
+        "rate": 0,
+        "amount": 40,
+        "tax": 0
+      }
+    ],
+    "grossAmount": 40,
+    "adjustments": []
+  },
+  "0d4aa0abe6ba20e69d2800af0bc7aef85e4c5761d81868ce6431ec621717d769": {
+    "supplier": "Market Street Grocery",
+    "invoiceNumber": "",
+    "date": "2026-04-10",
+    "currency": "USD",
+    "documentType": "receipt",
+    "paymentStatus": "paid",
+    "netAmount": 25,
+    "vatBreakdown": [
+      {
+        "rate": 0,
+        "amount": 25,
+        "tax": 0
+      }
+    ],
+    "grossAmount": 25,
+    "adjustments": []
+  },
+  "f367c38aa54d077c4cb638bc154e8e8143aa2e80802c9029c7abf170866a1fbc": {
+    "supplier": "Market Street Grocery",
+    "invoiceNumber": "",
+    "date": "2026-04-10",
+    "currency": "USD",
+    "documentType": "receipt",
+    "paymentStatus": "paid",
+    "netAmount": 25,
+    "vatBreakdown": [
+      {
+        "rate": 0,
+        "amount": 25,
+        "tax": 0
+      }
+    ],
+    "grossAmount": 25,
+    "adjustments": []
+  }
+}
